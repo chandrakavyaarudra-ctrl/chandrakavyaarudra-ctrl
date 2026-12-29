@@ -37,7 +37,7 @@ I'm a passionate Computer Science graduate interested in developing practical an
 
 ## 🚀 Featured Projects
 
-### 1. Inventory Management System
+### 1. [Inventory Management System](https://github.com/chandrakavyaarudra-ctrl/Inventory-Management-System)
 - Developed a full-stack inventory management application.
 - Implemented CRUD operations for product management.
 - Dashboard displaying total products, stock quantity and inventory value.
