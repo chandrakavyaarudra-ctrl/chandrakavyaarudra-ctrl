@@ -51,4 +51,16 @@ I'm a passionate B.Tech graduate interested in building practical web applicatio
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chandrakavyaarudra-ctrl&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chandrakavyaarudra-ctrl&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=chandrakavyaarudra-ctrl&theme=tokyonight)
+
+---
+
 ⭐ Thanks for visiting my profile!
