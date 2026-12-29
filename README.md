@@ -73,8 +73,11 @@ I'm a passionate Computer Science graduate interested in developing practical an
 
 ## 📊 GitHub Statistics
 
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=chandrakavyaarudra-ctrl&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chandrakavyaarudra-ctrl&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chandrakavyaarudra-ctrl&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chandrakavyaarudra-ctrl&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chandrakavyaarudra-ctrl&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chandrakavyaarudra-ctrl&theme=tokyonight&utcOffset=0)
 
 ---
 
