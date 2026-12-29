@@ -13,6 +13,9 @@ I'm a passionate B.Tech graduate interested in building practical web applicatio
 ---
 
 ## 🛠️ Technical Skills
+### My Tech Stack
+
+![My Skills](https://skillicons.dev/icons?i=java,spring,react,html,css,js,mysql,git,github,vscode)
 
 **Programming Languages**
 - Java, Python, JavaScript, SQL
@@ -44,7 +47,7 @@ I'm a passionate B.Tech graduate interested in building practical web applicatio
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/chandrakavyaarudra-ctrl
-- LinkedIn: [https://www.linkedin.com/in/chandra-kavya-arudra-986a3a261?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- LinkedIn: [https://www.linkedin.com/in/chandra-kavya-arudra-986a3a261]
 
 ---
 
