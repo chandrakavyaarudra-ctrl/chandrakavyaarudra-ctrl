@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi there 👋, I'm Kavya!
 
-<!--
-**chandrakavyaarudra-ctrl/chandrakavyaarudra-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Full Stack Developer | B.Tech Graduate
 
-Here are some ideas to get you started:
+I'm a passionate B.Tech graduate interested in building practical web applications using Java and modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech Graduate in Computer Science and Engineering.
+- 💻 Interested in Java Full Stack Development.
+- 🌱 Currently improving my skills in Spring Boot, React.js and SQL.
+- 🚀 Building real-world projects and learning new technologies.
+- 🎯 Aspiring Software Engineer.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java, Python, JavaScript, SQL
+
+**Backend Development**
+- Core Java, Spring Boot, Spring MVC, REST APIs
+
+**Frontend Development**
+- HTML5, CSS3, React.js
+
+**Database**
+- MySQL
+
+**Tools**
+- Eclipse, VS Code, Git, GitHub, Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Inventory Management System
+- Developed a full-stack inventory management application.
+- Implemented CRUD operations for product management.
+- Dashboard to track total products, stock and inventory value.
+- Technologies: Java, Spring Boot, React.js, MySQL.
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/chandrakavyaarudra-ctrl
+- LinkedIn: [https://www.linkedin.com/in/chandra-kavya-arudra-986a3a261?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+
+---
+
+⭐ Thanks for visiting my profile!
